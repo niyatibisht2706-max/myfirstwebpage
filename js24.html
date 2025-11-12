@@ -1,0 +1,21 @@
+<html>
+<head>
+   <title>Dynamic Content Example</title>
+</head>
+<body>
+   <h1 id="dynamic-heading">Welcome to My Website</h1>
+   <button onclick="changeContent()">Click Me to Change Content</button>
+
+
+   <script>
+     function changeContent() {
+        const heading = document.getElementById("dynamic-heading");
+        // Change its content dynamically
+        heading.textContent ="Thanks for Visiting!";
+        // Optionally , you can also style it dynamically
+        heading.style.color = "blue";
+        heading.style.fontSize ="2rem";
+        }
+   </script>
+   </body>
+   </html>
